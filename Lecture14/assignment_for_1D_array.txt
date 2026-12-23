@@ -1,0 +1,10 @@
+01. Write a program to find the max element in array
+02. Write a program to find the second largest array 
+03. Write a program to count and print a unique elements in a array
+04. Write a program to print and count the duplicate element in array
+05. Write a program to to count the even or odd element in array and print them
+06. Write a program to check a prime number is present in array or not
+07. Write a program to find the average of array elements
+08. Write a program to copy all the elements to array to another array
+09. Write a program to insert a new element in existing array
+10. Write a program to merge two arrays into third array
